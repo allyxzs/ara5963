@@ -1,0 +1,10 @@
+name: ara5963
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Fish Farming & Ponds Guide — Guide to fish species for dug ponds (ARA 5963, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5963:
+    main: src/main.cr
